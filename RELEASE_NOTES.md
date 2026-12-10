@@ -2,12 +2,14 @@
 
 ## \[10.16.0\] - TBD
 
+This release does not include any changes to the CSS, Less or JavaScript in the package.
+
 ## Changed
 
-- move `react`, `react-dom`, `react-router-dom`, `react-router-hash-link`, `@codesandbox/sandpack-react`, `classnames` and `normalize.css` from `dependencies` to `devDependencies`. They are only used by the documentation site and are no longer installed for consumers of the package. This removes the known `react-router` 6.x vulnerabilities from consumer projects
-  - the shipped CSS, Less and JavaScript (`dist/designguide`, `src/less`, `src/scripts`) are unchanged. The design guide scripts never used React
-  - **action may be needed:** if your project imports any of these packages without listing them in its own `package.json`, add them there. Until now they may have been installed only because the design guide depended on them
-  - `core-js` stays in `dependencies`, because some build setups (e.g. Vue CLI's babel preset) need it without declaring it
+- Dependencies
+  - `react`, `react-dom`, `react-router-dom`, `react-router-hash-link`, `@codesandbox/sandpack-react`, `classnames` and `normalize.css` are moved from `dependencies` to `devDependencies`, since only the documentation site uses them. They are no longer installed for consumers, which removes the known `react-router` 6.x vulnerabilities
+  - if your project imports any of these packages without listing them in its own `package.json`, add them there
+  - `core-js` stays in `dependencies`, because some build setups (e.g. the Vue CLI babel preset) rely on it being installed
 
 ## \[10.15.1\] - 09/12/2026
 
