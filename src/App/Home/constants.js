@@ -6,6 +6,25 @@ const basename = process.env.basename;
 
 export const changeLogs = [
 	{
+		version: "10.16.0",
+		title: "No more React dependencies for consumers",
+		text: (
+			<>
+				<p>
+					React, React Router and the other packages used only by this
+					documentation site are no longer installed as dependencies of the
+					package. This removes the known react-router vulnerabilities from
+					projects using the Design Guide. There are no changes to the CSS or
+					JavaScript.
+				</p>
+				<p>
+					If your project uses any of these packages without listing them in its
+					own package.json, add them there.
+				</p>
+			</>
+		)
+	},
+	{
 		version: "10.15.1",
 		title: "Fewer vulnerable dependencies",
 		text: (

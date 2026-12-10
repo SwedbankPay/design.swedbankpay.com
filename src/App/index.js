@@ -68,7 +68,10 @@ export const VersionTopBanner = () => {
 	const [version, setVersion] = useState(undefined);
 
 	useEffect(() => {
-		fetch("https://design.swedbankpay.com/latestVersion.json")
+		// latestVersion.json has no Cache-Control header, so without no-cache browsers can show an outdated banner for days after a release
+		fetch("https://design.swedbankpay.com/latestVersion.json", {
+			cache: "no-cache",
+		})
 			.then((data) => data.json())
 			.then((data) => setVersion(data.latestVersion))
 			.catch((error) =>
