@@ -1,6 +1,6 @@
 {
 	"name": "@swedbankpay/design-guide",
-	"version": "10.15.1",
+	"version": "10.16.0",
 	"description": "Swedbank Pay Design Guide",
 	"main": "src/scripts/main/index.js",
 	"scripts": {
@@ -41,18 +41,11 @@
 		"not dead"
 	],
 	"dependencies": {
-		"@codesandbox/sandpack-react": "^1.20.7",
 		"@vectoricons/atlas-icons": "^0.0.7",
 		"chalk": "^5.6.2",
 		"chart.js": "^2.9.4",
-		"classnames": "^2.5.1",
 		"core-js": "^3.50.0",
-		"flatpickr": "^4.6.13",
-		"normalize.css": "^8.0.1",
-		"react": "^18.3.1",
-		"react-dom": "^18.3.1",
-		"react-router-dom": "^6.30.6",
-		"react-router-hash-link": "^2.4.3"
+		"flatpickr": "^4.6.13"
 	},
 	"devDependencies": {
 		"@babel/cli": "^7.29.7",
@@ -60,6 +53,7 @@
 		"@babel/eslint-parser": "^7.29.7",
 		"@babel/preset-env": "^7.29.7",
 		"@babel/preset-react": "^7.29.7",
+		"@codesandbox/sandpack-react": "^1.20.7",
 		"@eslint/js": "^9.39.5",
 		"@playwright/test": "^1.63.0",
 		"@testing-library/jest-dom": "^6.9.1",
@@ -68,6 +62,7 @@
 		"babel-loader": "^9.2.1",
 		"babel-plugin-root-import": "^6.6.0",
 		"babel-plugin-transform-dynamic-import": "^2.1.0",
+		"classnames": "^2.5.1",
 		"css-loader": "^6.11.0",
 		"css-minimizer-webpack-plugin": "^5.0.1",
 		"eslint": "^9.39.5",
@@ -88,10 +83,15 @@
 		"less-loader": "^11.1.4",
 		"mini-css-extract-plugin": "^2.10.2",
 		"node-fetch": "^3.3.2",
+		"normalize.css": "^8.0.1",
 		"postcss-less": "^6.0.0",
 		"postcss-loader": "^8.2.1",
 		"postcss-preset-env": "^10.6.1",
 		"prettier": "^3.9.6",
+		"react": "^18.3.1",
+		"react-dom": "^18.3.1",
+		"react-router-dom": "^6.30.6",
+		"react-router-hash-link": "^2.4.3",
 		"react-test-renderer": "^18.3.1",
 		"style-loader": "^3.3.4",
 		"stylelint": "^16.26.1",
