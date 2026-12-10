@@ -6,6 +6,19 @@ const basename = process.env.basename;
 
 export const changeLogs = [
 	{
+		version: "10.15.1",
+		title: "Fewer vulnerable dependencies",
+		text: (
+			<>
+				<p>
+					js-beautify is no longer installed as a dependency of the package, which
+					removes several known vulnerabilities from projects using the Design
+					Guide. There are no changes to the CSS or JavaScript.
+				</p>
+			</>
+		)
+	},
+	{
 		version: "10.15.0",
 		title: "Updated color palette",
 		text: (
